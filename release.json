@@ -1,0 +1,12 @@
+{
+  "tag": "v1.9.2",
+  "title": "Screen Awake 1.9.2",
+  "package": "com.screenawake.app",
+  "files": [
+    {
+      "name": "ScreenAwake-1.9.2.apk",
+      "stable": "ScreenAwake.apk"
+    }
+  ],
+  "notes": "Screen Awake 1.9.2 for Android 7.0 and up.\n\n| file | what |\n|---|---|\n| `ScreenAwake-1.9.2.apk` | the app |\n| `ScreenAwake.apk` | the same file under a name that never changes, for an always-latest link |\n\nSigned with the release key, so it installs over earlier versions and keeps your data.\n"
+}
